@@ -22,7 +22,7 @@ button { color: inherit; }
   min-height: 100vh;
   overflow: hidden;
   isolation: isolate;
-  background: #0b347e url("/wallpaper.svg") center / cover no-repeat fixed;
+  background: #0b347e url("./assets/wallpaper.svg") center / cover no-repeat fixed;
 }
 .desktop::before {
   position: absolute;
