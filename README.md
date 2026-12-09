@@ -21,11 +21,11 @@ Run `npm run build:all` to build the app and the single-file JavaScript UI bundl
 The template loads the versioned files from this public repository:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/luketsg17gamer-hash/root-singlefile-ui@v1.0.1/dist/cdn/root-ui.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/luketsg17gamer-hash/root-singlefile-ui@1.0.2/dist/cdn/root-ui.css">
 <div id="root"></div>
 <script src="/scramjet/scramjet.js"></script>
 <script src="/controller/controller.api.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/luketsg17gamer-hash/root-singlefile-ui@v1.0.1/dist/cdn/root-ui.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/luketsg17gamer-hash/root-singlefile-ui@1.0.2/dist/cdn/root-ui.js"></script>
 ```
 
 Keep the page on the Root server's own origin. Its same-origin service worker, controller assets, authenticated session cookie, and protected `/wisp/` WebSocket are required; the jsDelivr bundle is only the custom UI client. Never publish credentials or point the client at an unauthenticated Wisp server. The `@scramjet/utility` URL is a CommonJS Transform Hub utility package, not the browser proxy runtime.
